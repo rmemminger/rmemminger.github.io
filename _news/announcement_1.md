@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-09-30 18:00:00-0400
+date: 2026-09-16 18:00:00-0400
 inline: true
 related_posts: false
 ---
 
-Coming soon!
+I presented our DEClimate corpus at KONVENS Hamburg.
